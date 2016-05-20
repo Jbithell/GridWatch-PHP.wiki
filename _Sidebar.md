@@ -1,0 +1,1 @@
+Download using (Composer &amp; Packagist)[https://packagist.org/packages/jbithell/gridwatch]
