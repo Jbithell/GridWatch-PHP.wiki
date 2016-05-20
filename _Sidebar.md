@@ -1,1 +1,1 @@
-Download using (Composer &amp; Packagist)[https://packagist.org/packages/jbithell/gridwatch]
+Download using [Composer & Packagist](https://packagist.org/packages/jbithell/gridwatch)
