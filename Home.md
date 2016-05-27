@@ -4,4 +4,5 @@
 
 Install using composer
 `composer require jbithell/gridwatch`
+
 Then call `Grid::get()` - initialisation not required 
